@@ -7,3 +7,16 @@ https://deepnote.com/workspace/personal-workspace-794f-41a4f24a-11d7-4d99-9643-4
 
 
 https://stackoverflow.com/questions/58712891/testing-prediction-model-with-user-input
+
+
+print("Enter your own data to test the model:")
+pregnancy = int(input("Enter Pregnancy:"))
+glucose = int(input("Enter Glucose:"))
+bloodpressure = int(input("Enter Blood Pressue:"))
+skinthickness = int(input("Enter Skin Thickness:"))
+insulin = int(input("Enter Insulin:"))
+bmi = float(input("Enter BMI:"))
+DiabetesPedigreeFunction = float(input("Enter DiabetesPedigreeFunction:"))
+age = int(input("Enter Age:"))
+userInput = [pregnancy, glucose, bloodpressure, skinthickness, insulin, bmi, 
+DiabetesPedigreeFunction, age]
