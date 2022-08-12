@@ -4,3 +4,6 @@ https://viblo.asia/p/ung-dung-thuat-toan-naive-bayes-trong-giai-quyet-bai-toan-c
 https://notebook.community/samoturk/HUB-machine-learning/ipython/Prediction%20of%20diabetes%20with%20scikit-learn-minimal
 
 https://deepnote.com/workspace/personal-workspace-794f-41a4f24a-11d7-4d99-9643-4d869e824e16/project/HUB-machine-learning-d18164c8-60f0-4c80-9abd-227c3252c64b/%2Fipython%2FPrediction%20of%20diabetes%20with%20scikit-learn.ipynb
+
+
+https://stackoverflow.com/questions/58712891/testing-prediction-model-with-user-input
